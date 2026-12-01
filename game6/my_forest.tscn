@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://b2rjjvoyam41o"]
 
-[ext_resource type="Script" uid="uid://swr4c5kaffkc" path="res://my_world.gd" id="2_n3e00"]
+[ext_resource type="Script" path="res://my_world.gd" id="2_n3e00"]
 [ext_resource type="Texture2D" uid="uid://ta45smayyqqa" path="res://img/Myforest.png" id="3_27c17"]
-[ext_resource type="PackedScene" uid="uid://cwb8u3pq24cdt" path="res://hanako.tscn" id="res://hanako.tscn"]
+[ext_resource type="PackedScene" uid="uid://birorjaf7130i" path="res://apple.tscn" id="res://apple.tscn"]
+[ext_resource type="PackedScene" uid="uid://usm73vul3dky" path="res://grape.tscn" id="res://grape.tscn"]
 [ext_resource type="PackedScene" uid="uid://bt5vi5g7hm8j8" path="res://orange.tscn" id="res://orange.tscn"]
+[ext_resource type="PackedScene" uid="uid://cppc44v2ps33c" path="res://tom.tscn" id="res://tom.tscn"]
 [ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
 
 [node name="MyForest" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
@@ -12,8 +14,14 @@ script = ExtResource("2_n3e00")
 [node name="Sprite2D" parent="." index="0" unique_id=1597890546]
 texture = ExtResource("3_27c17")
 
-[node name="HANAKO" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://hanako.tscn")]
-position = Vector2(349, 226)
+[node name="ORANGE" parent="." index="2" unique_id=215862629 instance=ExtResource("res://orange.tscn")]
+position = Vector2(324, 112)
 
-[node name="ORANGE" parent="." index="3" unique_id=215862629 instance=ExtResource("res://orange.tscn")]
-position = Vector2(341, 294)
+[node name="GRAPE" parent="." index="3" unique_id=1239789849 instance=ExtResource("res://grape.tscn")]
+position = Vector2(434, 179)
+
+[node name="TOM" parent="." index="4" unique_id=839984355 instance=ExtResource("res://tom.tscn")]
+position = Vector2(376, 327)
+
+[node name="APPLE" parent="." index="5" unique_id=539698572 instance=ExtResource("res://apple.tscn")]
+position = Vector2(291, 227)
