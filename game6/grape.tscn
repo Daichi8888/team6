@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://usm73vul3dky"]
+
+[ext_resource type="Script" uid="uid://bh4wdif747egm" path="res://grape.gd" id="2_3fcr5"]
+[ext_resource type="Texture2D" uid="uid://dtw184u8if2yk" path="res://img/GRAPE.png" id="3_jwh5t"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yafxw"]
+radius = 23.0
+height = 46.0
+
+[node name="GRAPE" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+script = ExtResource("2_3fcr5")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+texture = ExtResource("3_jwh5t")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CapsuleShape2D_yafxw")
