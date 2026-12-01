@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://hsvqcgwxd1of"]
+
+[ext_resource type="Script" uid="uid://myo1hgg7nvp" path="res://ringo.gd" id="2_bn8a8"]
+[ext_resource type="Texture2D" uid="uid://rl0qrllyjfdx" path="res://img/fruit_apple.png" id="2_f4ui0"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bn8a8"]
+radius = 25.0
+
+[node name="RINGO" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+script = ExtResource("2_bn8a8")
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_f4ui0")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=881902376]
+shape = SubResource("CircleShape2D_bn8a8")
